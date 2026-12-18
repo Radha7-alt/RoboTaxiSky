@@ -1,48 +1,4 @@
 {
-  "2026-12-10": {
-    "volume": 931,
-    "sentiment": {
-      "neutral": 815,
-      "negative": 74,
-      "positive": 42
-    },
-    "emotion": {
-      "neutral": 311,
-      "fear": 368,
-      "sadness": 75,
-      "surprise": 73,
-      "joy": 69,
-      "anger": 35
-    },
-    "language": {
-      "en": 236,
-      "ja": 91,
-      "sv": 109,
-      "pt": 17,
-      "ja-JP": 1,
-      "ko": 5,
-      "nb": 56,
-      "no": 11,
-      "ca": 2,
-      "en-US": 16,
-      "fr": 4,
-      "pt-BR": 2,
-      "tr": 2,
-      "de": 3,
-      "zh": 3,
-      "es": 2,
-      "uk": 2,
-      "cs": 2,
-      "ru": 2,
-      "sv-FI": 2,
-      "sv-SE": 2,
-      "vi": 1,
-      "fi": 1,
-      "th": 1,
-      "tl": 1,
-      "ms": 1
-    }
-  },
   "2026-12-11": {
     "volume": 889,
     "sentiment": {
@@ -294,6 +250,52 @@
       "he": 1,
       "es": 5,
       "sk": 1
+    }
+  },
+  "2026-12-17": {
+    "volume": 789,
+    "sentiment": {
+      "neutral": 680,
+      "negative": 61,
+      "positive": 48
+    },
+    "emotion": {
+      "fear": 319,
+      "joy": 73,
+      "surprise": 46,
+      "neutral": 262,
+      "sadness": 51,
+      "disgust": 2,
+      "anger": 36
+    },
+    "language": {
+      "ja": 91,
+      "sv": 92,
+      "en": 221,
+      "nb": 70,
+      "pt": 13,
+      "en-AU": 1,
+      "de": 7,
+      "es": 5,
+      "en-US": 6,
+      "ko": 7,
+      "tr": 4,
+      "pt-BR": 2,
+      "zh": 5,
+      "no": 6,
+      "en-GB": 1,
+      "fr": 5,
+      "ca": 2,
+      "es-ES": 1,
+      "ja-JP": 1,
+      "ru": 1,
+      "it": 1,
+      "en-us": 1,
+      "ro": 1,
+      "sv-FI": 1,
+      "sv-SE": 1,
+      "nl": 1,
+      "nn": 1
     }
   }
 }
