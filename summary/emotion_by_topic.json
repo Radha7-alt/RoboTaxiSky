@@ -1,73 +1,73 @@
 {
-  "topic_0": {
-    "fear": 1045,
-    "neutral": 929,
-    "joy": 32,
-    "anger": 24,
-    "surprise": 16,
-    "sadness": 22,
-    "disgust": 7
+  "topic_4": {
+    "fear": 163,
+    "anger": 48,
+    "neutral": 124,
+    "surprise": 33,
+    "joy": 37,
+    "sadness": 31,
+    "disgust": 4
   },
   "topic_1": {
-    "fear": 217,
+    "surprise": 140,
+    "sadness": 104,
+    "fear": 214,
     "neutral": 153,
-    "joy": 157,
-    "sadness": 110,
-    "anger": 53,
-    "surprise": 103,
-    "disgust": 3
+    "joy": 163,
+    "anger": 46,
+    "disgust": 1
   },
   "topic_5": {
-    "surprise": 74,
-    "fear": 87,
-    "neutral": 146,
-    "anger": 8,
-    "joy": 34,
-    "sadness": 43
+    "fear": 69,
+    "joy": 29,
+    "neutral": 139,
+    "surprise": 71,
+    "sadness": 40,
+    "anger": 4
   },
-  "topic_3": {
-    "anger": 26,
-    "fear": 224,
-    "sadness": 44,
-    "neutral": 143,
-    "joy": 31,
-    "surprise": 33,
-    "disgust": 2
-  },
-  "topic_4": {
-    "neutral": 156,
-    "joy": 45,
-    "fear": 199,
-    "sadness": 37,
-    "anger": 50,
-    "surprise": 46,
-    "disgust": 3
+  "topic_0": {
+    "neutral": 976,
+    "fear": 1036,
+    "disgust": 12,
+    "joy": 30,
+    "sadness": 21,
+    "anger": 29,
+    "surprise": 19
   },
   "topic_6": {
-    "neutral": 163,
-    "fear": 143,
-    "sadness": 38,
-    "joy": 16,
-    "surprise": 17,
-    "anger": 24,
+    "neutral": 157,
+    "fear": 178,
+    "sadness": 48,
+    "joy": 27,
+    "surprise": 18,
+    "anger": 25,
     "disgust": 1
-  },
-  "topic_2": {
-    "neutral": 110,
-    "fear": 157,
-    "surprise": 21,
-    "joy": 37,
-    "anger": 16,
-    "sadness": 13,
-    "disgust": 2
   },
   "topic_7": {
-    "sadness": 70,
-    "fear": 124,
-    "anger": 33,
-    "surprise": 107,
+    "sadness": 65,
+    "anger": 37,
     "neutral": 126,
-    "joy": 40,
+    "joy": 45,
+    "fear": 126,
+    "surprise": 71,
     "disgust": 1
+  },
+  "topic_3": {
+    "neutral": 159,
+    "fear": 212,
+    "anger": 21,
+    "joy": 30,
+    "surprise": 29,
+    "sadness": 34,
+    "disgust": 2
+  },
+  "topic_2": {
+    "neutral": 85,
+    "fear": 167,
+    "anger": 21,
+    "sadness": 35,
+    "surprise": 22,
+    "joy": 39,
+    "disgust": 2
   }
 }

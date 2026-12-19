@@ -1,327 +1,43 @@
 {
-  "topic_0": {
-    "label": [
-      "av",
-      "en",
-      "det",
-      "på",
-      "som"
-    ],
-    "count": 2075,
-    "daily": {
-      "2026-12-11": 324,
-      "2026-12-12": 300,
-      "2026-12-13": 263,
-      "2026-12-14": 277,
-      "2026-12-15": 304,
-      "2026-12-16": 260,
-      "2026-12-17": 347
-    },
-    "sentiment": {
-      "neutral": 2048,
-      "negative": 18,
-      "positive": 9
-    },
-    "emotion": {
-      "fear": 1045,
-      "neutral": 929,
-      "joy": 32,
-      "anger": 24,
-      "surprise": 16,
-      "sadness": 22,
-      "disgust": 7
-    },
-    "hashtags": [
-      "#FANZA",
-      "#AV",
-      "#AV女優",
-      "#avgeek",
-      "#celebplanes",
-      "#celebjettracking",
-      "#privatejet",
-      "#Navidad",
-      "#CazandoGangas",
-      "#PR"
-    ],
-    "emojis": [
-      "👉",
-      "👇",
-      "🎄",
-      "🔔",
-      "🔥",
-      "💰",
-      "🎬",
-      "★",
-      "💕",
-      "🚨"
-    ]
-  },
-  "topic_1": {
-    "label": [
-      "cruise",
-      "ship",
-      "gal",
-      "10",
-      "tom"
-    ],
-    "count": 796,
-    "daily": {
-      "2026-12-11": 154,
-      "2026-12-12": 173,
-      "2026-12-13": 38,
-      "2026-12-14": 119,
-      "2026-12-15": 92,
-      "2026-12-16": 108,
-      "2026-12-17": 112
-    },
-    "sentiment": {
-      "negative": 133,
-      "neutral": 550,
-      "positive": 113
-    },
-    "emotion": {
-      "fear": 217,
-      "neutral": 153,
-      "joy": 157,
-      "sadness": 110,
-      "anger": 53,
-      "surprise": 103,
-      "disgust": 3
-    },
-    "hashtags": [
-      "#celebplanes",
-      "#celebjettracking",
-      "#privatejet",
-      "#avgeek",
-      "#FANZA",
-      "#AV",
-      "#AV女優",
-      "#CazandoGangas",
-      "#Navidad",
-      "#PR"
-    ],
-    "emojis": [
-      "👉",
-      "🎄",
-      "🔔",
-      "🇺",
-      "👇",
-      "🇦",
-      "🔴",
-      "💰",
-      "🚀",
-      "🔥"
-    ]
-  },
-  "topic_5": {
-    "label": [
-      "gal",
-      "1h",
-      "run",
-      "closed",
-      "gulfstream"
-    ],
-    "count": 392,
-    "daily": {
-      "2026-12-11": 61,
-      "2026-12-12": 82,
-      "2026-12-13": 23,
-      "2026-12-14": 19,
-      "2026-12-15": 59,
-      "2026-12-16": 96,
-      "2026-12-17": 52
-    },
-    "sentiment": {
-      "neutral": 355,
-      "negative": 21,
-      "positive": 16
-    },
-    "emotion": {
-      "surprise": 74,
-      "fear": 87,
-      "neutral": 146,
-      "anger": 8,
-      "joy": 34,
-      "sadness": 43
-    },
-    "hashtags": [
-      "#celebplanes",
-      "#celebjettracking",
-      "#privatejet",
-      "#avgeek",
-      "#AV女優",
-      "#FANZA",
-      "#CazandoGangas",
-      "#Navidad",
-      "#PR",
-      "#AV"
-    ],
-    "emojis": [
-      "👉",
-      "🎄",
-      "🔔",
-      "♡",
-      "💕",
-      "🔗",
-      "📍",
-      "★",
-      "😅",
-      "💖"
-    ]
-  },
-  "topic_3": {
-    "label": [
-      "av",
-      "new",
-      "line",
-      "por",
-      "oferta"
-    ],
-    "count": 503,
-    "daily": {
-      "2026-12-11": 62,
-      "2026-12-12": 35,
-      "2026-12-13": 103,
-      "2026-12-14": 50,
-      "2026-12-15": 116,
-      "2026-12-16": 55,
-      "2026-12-17": 82
-    },
-    "sentiment": {
-      "neutral": 409,
-      "negative": 76,
-      "positive": 18
-    },
-    "emotion": {
-      "anger": 26,
-      "fear": 224,
-      "sadness": 44,
-      "neutral": 143,
-      "joy": 31,
-      "surprise": 33,
-      "disgust": 2
-    },
-    "hashtags": [
-      "#FANZA",
-      "#celebplanes",
-      "#celebjettracking",
-      "#privatejet",
-      "#avgeek",
-      "#AV",
-      "#CazandoGangas",
-      "#Navidad",
-      "#AV女優",
-      "#PR"
-    ],
-    "emojis": [
-      "👉",
-      "🎄",
-      "🔔",
-      "♡",
-      "🔥",
-      "👇",
-      "🔗",
-      "📊",
-      "🔻",
-      "💰"
-    ]
-  },
   "topic_4": {
     "label": [
-      "autonomy",
-      "human",
-      "people",
-      "ai",
-      "like"
+      "avísame",
+      "si",
+      "baja",
+      "oferta",
+      "comprar"
     ],
-    "count": 536,
+    "count": 440,
     "daily": {
-      "2026-12-11": 137,
       "2026-12-12": 47,
       "2026-12-13": 49,
       "2026-12-14": 144,
       "2026-12-15": 58,
       "2026-12-16": 46,
-      "2026-12-17": 55
-    },
-    "sentiment": {
-      "neutral": 432,
-      "negative": 77,
-      "positive": 27
-    },
-    "emotion": {
-      "neutral": 156,
-      "joy": 45,
-      "fear": 199,
-      "sadness": 37,
-      "anger": 50,
-      "surprise": 46,
-      "disgust": 3
-    },
-    "hashtags": [
-      "#celebplanes",
-      "#celebjettracking",
-      "#privatejet",
-      "#avgeek",
-      "#FANZA",
-      "#AV",
-      "#CazandoGangas",
-      "#Navidad",
-      "#AV女優",
-      "#VIC"
-    ],
-    "emojis": [
-      "👉",
-      "🔗",
-      "🎄",
-      "🔔",
-      "🚌",
-      "🕳",
-      "📊",
-      "📍",
-      "🔥",
-      "👇"
-    ]
-  },
-  "topic_6": {
-    "label": [
-      "購入pr",
-      "女優判定",
-      "av女優判定ai",
-      "いきなりエロざんまい",
-      "出演"
-    ],
-    "count": 402,
-    "daily": {
-      "2026-12-11": 44,
-      "2026-12-12": 31,
-      "2026-12-13": 67,
-      "2026-12-14": 96,
-      "2026-12-15": 36,
-      "2026-12-16": 111,
-      "2026-12-17": 17
+      "2026-12-17": 55,
+      "2026-12-18": 41
     },
     "sentiment": {
       "neutral": 342,
-      "positive": 12,
-      "negative": 48
+      "negative": 71,
+      "positive": 27
     },
     "emotion": {
-      "neutral": 163,
-      "fear": 143,
-      "sadness": 38,
-      "joy": 16,
-      "surprise": 17,
-      "anger": 24,
-      "disgust": 1
+      "fear": 163,
+      "anger": 48,
+      "neutral": 124,
+      "surprise": 33,
+      "joy": 37,
+      "sadness": 31,
+      "disgust": 4
     },
     "hashtags": [
-      "#AV",
-      "#FANZA",
       "#celebplanes",
       "#celebjettracking",
       "#privatejet",
       "#avgeek",
+      "#AV",
+      "#FANZA",
       "#CazandoGangas",
       "#Navidad",
       "#AV女優",
@@ -333,53 +49,394 @@
       "🔔",
       "🚨",
       "👇",
-      "🔥",
       "🔗",
-      "😳",
+      "⚠",
+      "☆",
+      "♡",
+      "🚇"
+    ]
+  },
+  "topic_1": {
+    "label": [
+      "cruise",
+      "gal",
+      "just",
+      "ship",
+      "tom"
+    ],
+    "count": 821,
+    "daily": {
+      "2026-12-12": 173,
+      "2026-12-13": 38,
+      "2026-12-14": 119,
+      "2026-12-15": 92,
+      "2026-12-16": 108,
+      "2026-12-17": 112,
+      "2026-12-18": 179
+    },
+    "sentiment": {
+      "neutral": 590,
+      "negative": 112,
+      "positive": 119
+    },
+    "emotion": {
+      "surprise": 140,
+      "sadness": 104,
+      "fear": 214,
+      "neutral": 153,
+      "joy": 163,
+      "anger": 46,
+      "disgust": 1
+    },
+    "hashtags": [
+      "#celebplanes",
+      "#celebjettracking",
+      "#privatejet",
+      "#avgeek",
+      "#FANZA",
+      "#AV",
+      "#AV女優",
+      "#CazandoGangas",
+      "#Navidad",
+      "#PR"
+    ],
+    "emojis": [
+      "👉",
+      "🎄",
+      "🔔",
+      "🇺",
+      "👇",
+      "🔴",
+      "🇦",
+      "💰",
+      "🔥",
+      "🔻"
+    ]
+  },
+  "topic_5": {
+    "label": [
+      "購入pr",
+      "女優判定",
+      "av女優判定ai",
+      "gal",
+      "gulfstream"
+    ],
+    "count": 352,
+    "daily": {
+      "2026-12-12": 82,
+      "2026-12-13": 23,
+      "2026-12-14": 19,
+      "2026-12-15": 59,
+      "2026-12-16": 96,
+      "2026-12-17": 52,
+      "2026-12-18": 21
+    },
+    "sentiment": {
+      "neutral": 333,
+      "negative": 12,
+      "positive": 7
+    },
+    "emotion": {
+      "fear": 69,
+      "joy": 29,
+      "neutral": 139,
+      "surprise": 71,
+      "sadness": 40,
+      "anger": 4
+    },
+    "hashtags": [
+      "#celebplanes",
+      "#celebjettracking",
+      "#privatejet",
+      "#avgeek",
+      "#AV女優",
+      "#FANZA",
+      "#PR",
+      "#CazandoGangas",
+      "#Navidad",
+      "#AV"
+    ],
+    "emojis": [
+      "👉",
+      "🎄",
+      "🔔",
+      "♡",
+      "💕",
+      "👇",
+      "★",
+      "😅",
+      "💖",
+      "🔥"
+    ]
+  },
+  "topic_0": {
+    "label": [
+      "det",
+      "på",
+      "en",
+      "som",
+      "og"
+    ],
+    "count": 2123,
+    "daily": {
+      "2026-12-12": 300,
+      "2026-12-13": 263,
+      "2026-12-14": 277,
+      "2026-12-15": 304,
+      "2026-12-16": 260,
+      "2026-12-17": 347,
+      "2026-12-18": 372
+    },
+    "sentiment": {
+      "neutral": 2096,
+      "negative": 18,
+      "positive": 9
+    },
+    "emotion": {
+      "neutral": 976,
+      "fear": 1036,
+      "disgust": 12,
+      "joy": 30,
+      "sadness": 21,
+      "anger": 29,
+      "surprise": 19
+    },
+    "hashtags": [
+      "#FANZA",
+      "#AV",
+      "#avgeek",
+      "#celebplanes",
+      "#celebjettracking",
+      "#privatejet",
+      "#AV女優",
+      "#Navidad",
+      "#CazandoGangas",
+      "#PR"
+    ],
+    "emojis": [
+      "👉",
+      "👇",
+      "🎄",
+      "🔔",
+      "🔥",
+      "💰",
+      "💕",
+      "🎬",
+      "🚨",
+      "★"
+    ]
+  },
+  "topic_6": {
+    "label": [
+      "av",
+      "2026",
+      "19",
+      "har",
+      "train"
+    ],
+    "count": 454,
+    "daily": {
+      "2026-12-12": 31,
+      "2026-12-13": 67,
+      "2026-12-14": 96,
+      "2026-12-15": 36,
+      "2026-12-16": 111,
+      "2026-12-17": 17,
+      "2026-12-18": 96
+    },
+    "sentiment": {
+      "neutral": 379,
+      "positive": 20,
+      "negative": 55
+    },
+    "emotion": {
+      "neutral": 157,
+      "fear": 178,
+      "sadness": 48,
+      "joy": 27,
+      "surprise": 18,
+      "anger": 25,
+      "disgust": 1
+    },
+    "hashtags": [
+      "#AV",
+      "#celebplanes",
+      "#celebjettracking",
+      "#privatejet",
+      "#avgeek",
+      "#FANZA",
+      "#CazandoGangas",
+      "#Navidad",
+      "#AV女優",
+      "#PR"
+    ],
+    "emojis": [
+      "👉",
+      "🎄",
+      "🔔",
+      "🔥",
+      "👇",
+      "🚨",
+      "♡",
+      "🔗",
       "🇺",
       "🎬"
     ]
   },
-  "topic_2": {
+  "topic_7": {
     "label": [
-      "comprar",
-      "por",
-      "oferta",
-      "avísame",
-      "baja"
+      "autonomy",
+      "ai",
+      "like",
+      "global",
+      "bskysocial"
     ],
-    "count": 356,
+    "count": 471,
     "daily": {
-      "2026-12-11": 38,
-      "2026-12-12": 47,
-      "2026-12-13": 105,
-      "2026-12-14": 43,
-      "2026-12-15": 36,
-      "2026-12-16": 45,
-      "2026-12-17": 42
+      "2026-12-12": 90,
+      "2026-12-13": 79,
+      "2026-12-14": 17,
+      "2026-12-15": 78,
+      "2026-12-16": 86,
+      "2026-12-17": 82,
+      "2026-12-18": 39
     },
     "sentiment": {
-      "neutral": 306,
-      "positive": 26,
-      "negative": 24
+      "negative": 84,
+      "neutral": 372,
+      "positive": 15
     },
     "emotion": {
-      "neutral": 110,
-      "fear": 157,
-      "surprise": 21,
-      "joy": 37,
-      "anger": 16,
-      "sadness": 13,
+      "sadness": 65,
+      "anger": 37,
+      "neutral": 126,
+      "joy": 45,
+      "fear": 126,
+      "surprise": 71,
+      "disgust": 1
+    },
+    "hashtags": [
+      "#celebplanes",
+      "#celebjettracking",
+      "#privatejet",
+      "#avgeek",
+      "#FANZA",
+      "#AV女優",
+      "#AV",
+      "#Navidad",
+      "#CazandoGangas",
+      "#PR"
+    ],
+    "emojis": [
+      "🔻",
+      "👉",
+      "🎄",
+      "🔔",
+      "👇",
+      "🔥",
+      "🚨",
+      "💕",
+      "♡",
+      "💸"
+    ]
+  },
+  "topic_3": {
+    "label": [
+      "charging",
+      "new",
+      "2026",
+      "watch",
+      "download"
+    ],
+    "count": 487,
+    "daily": {
+      "2026-12-12": 35,
+      "2026-12-13": 103,
+      "2026-12-14": 50,
+      "2026-12-15": 116,
+      "2026-12-16": 55,
+      "2026-12-17": 82,
+      "2026-12-18": 46
+    },
+    "sentiment": {
+      "neutral": 392,
+      "negative": 58,
+      "positive": 37
+    },
+    "emotion": {
+      "neutral": 159,
+      "fear": 212,
+      "anger": 21,
+      "joy": 30,
+      "surprise": 29,
+      "sadness": 34,
       "disgust": 2
     },
     "hashtags": [
-      "#Navidad",
-      "#CazandoGangas",
+      "#FANZA",
       "#celebplanes",
       "#celebjettracking",
       "#privatejet",
       "#avgeek",
       "#AV",
+      "#CazandoGangas",
+      "#Navidad",
+      "#AV女優",
+      "#PR"
+    ],
+    "emojis": [
+      "👉",
+      "🎄",
+      "🔔",
+      "♡",
+      "🔥",
+      "👇",
+      "📊",
+      "🔗",
+      "🔻",
+      "🎬"
+    ]
+  },
+  "topic_2": {
+    "label": [
+      "stalled",
+      "hours",
+      "2026",
+      "ai",
+      "just"
+    ],
+    "count": 371,
+    "daily": {
+      "2026-12-12": 47,
+      "2026-12-13": 105,
+      "2026-12-14": 43,
+      "2026-12-15": 36,
+      "2026-12-16": 45,
+      "2026-12-17": 42,
+      "2026-12-18": 53
+    },
+    "sentiment": {
+      "neutral": 303,
+      "negative": 36,
+      "positive": 32
+    },
+    "emotion": {
+      "neutral": 85,
+      "fear": 167,
+      "anger": 21,
+      "sadness": 35,
+      "surprise": 22,
+      "joy": 39,
+      "disgust": 2
+    },
+    "hashtags": [
+      "#Navidad",
+      "#CazandoGangas",
+      "#AV",
+      "#celebplanes",
+      "#celebjettracking",
+      "#privatejet",
+      "#avgeek",
       "#FANZA",
       "#AV女優",
       "#Juegodemesa"
@@ -389,69 +446,12 @@
       "🎄",
       "🔔",
       "👇",
-      "🔻",
-      "🚨",
       "🔥",
       "★",
-      "♡",
-      "📺"
-    ]
-  },
-  "topic_7": {
-    "label": [
-      "stalled",
-      "och",
-      "att",
-      "är",
-      "house"
-    ],
-    "count": 501,
-    "daily": {
-      "2026-12-11": 69,
-      "2026-12-12": 90,
-      "2026-12-13": 79,
-      "2026-12-14": 17,
-      "2026-12-15": 78,
-      "2026-12-16": 86,
-      "2026-12-17": 82
-    },
-    "sentiment": {
-      "neutral": 413,
-      "positive": 15,
-      "negative": 73
-    },
-    "emotion": {
-      "sadness": 70,
-      "fear": 124,
-      "anger": 33,
-      "surprise": 107,
-      "neutral": 126,
-      "joy": 40,
-      "disgust": 1
-    },
-    "hashtags": [
-      "#celebplanes",
-      "#celebjettracking",
-      "#privatejet",
-      "#avgeek",
-      "#FANZA",
-      "#AV",
-      "#AV女優",
-      "#gulfstreamg280",
-      "#Navidad",
-      "#CazandoGangas"
-    ],
-    "emojis": [
       "🔻",
-      "👉",
-      "👇",
-      "🎄",
-      "🔥",
-      "🔔",
       "🚨",
       "♡",
-      "💕",
-      "💸"
+      "📺"
     ]
   }
 }
