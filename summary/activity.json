@@ -1,43 +1,4 @@
 {
-  "2026-12-24": {
-    "volume": 808,
-    "sentiment": {
-      "neutral": 700,
-      "positive": 36,
-      "negative": 72
-    },
-    "emotion": {
-      "fear": 328,
-      "neutral": 303,
-      "sadness": 40,
-      "anger": 40,
-      "surprise": 34,
-      "joy": 59,
-      "disgust": 4
-    },
-    "language": {
-      "ja": 129,
-      "sv": 68,
-      "pt": 21,
-      "en": 194,
-      "fr": 8,
-      "nb": 57,
-      "es": 4,
-      "tr": 10,
-      "zh": 9,
-      "en-US": 2,
-      "no": 6,
-      "ko": 3,
-      "de": 4,
-      "cs": 1,
-      "nn": 3,
-      "ca": 3,
-      "da": 1,
-      "pt-BR": 1,
-      "uk": 1,
-      "gl": 1
-    }
-  },
   "2026-12-25": {
     "volume": 884,
     "sentiment": {
@@ -275,19 +236,19 @@
     }
   },
   "2026-12-30": {
-    "volume": 1921,
+    "volume": 1923,
     "sentiment": {
-      "neutral": 1616,
-      "positive": 101,
+      "neutral": 1617,
+      "positive": 102,
       "negative": 204
     },
     "emotion": {
       "neutral": 746,
-      "joy": 108,
+      "joy": 109,
       "anger": 90,
       "sadness": 103,
       "fear": 746,
-      "surprise": 121,
+      "surprise": 122,
       "disgust": 7
     },
     "language": {
@@ -322,6 +283,52 @@
       "en-GB": 1,
       "lv": 1,
       "ta": 1
+    }
+  },
+  "2026-12-31": {
+    "volume": 1635,
+    "sentiment": {
+      "neutral": 1397,
+      "negative": 149,
+      "positive": 89
+    },
+    "emotion": {
+      "sadness": 91,
+      "anger": 66,
+      "neutral": 628,
+      "surprise": 93,
+      "fear": 650,
+      "joy": 98,
+      "disgust": 9
+    },
+    "language": {
+      "en": 452,
+      "nb": 120,
+      "ja": 263,
+      "pt": 40,
+      "sv": 142,
+      "es": 8,
+      "sv-FI": 2,
+      "sv-SE": 2,
+      "no": 17,
+      "en-US": 5,
+      "ko": 10,
+      "tr": 26,
+      "zh": 16,
+      "nn": 4,
+      "cs": 3,
+      "sl": 1,
+      "fr": 9,
+      "ca": 3,
+      "nl": 3,
+      "fi": 1,
+      "it": 1,
+      "de": 3,
+      "pt-BR": 1,
+      "pl": 2,
+      "sw": 1,
+      "ha": 1,
+      "is": 1
     }
   }
 }
